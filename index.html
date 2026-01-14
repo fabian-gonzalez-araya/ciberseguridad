@@ -119,7 +119,6 @@
 
     <!-- HEADER / NAVEGACIÓN -->
     <header class="bg-orange-600 sticky top-0 z-50 shadow-lg border-b-4 border-orange-800">
-        <!-- CAMBIO: Ancho ajustado al 95% -->
         <div class="w-[95%] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <!-- Logo / Título -->
@@ -161,7 +160,6 @@
     </header>
 
     <!-- LAYOUT PRINCIPAL -->
-    <!-- CAMBIO: Ancho ajustado al 95% -->
     <main class="w-[95%] mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row gap-8">
 
         <!-- ASISTENTE VIRTUAL (SIDEBAR) -->
@@ -195,7 +193,7 @@
                             <span id="btn-read-text">Lectura</span>
                         </button>
 
-                        <!-- BOTÓN 2: RESUMEN (NUEVO) -->
+                        <!-- BOTÓN 2: RESUMEN -->
                         <button id="btn-summary" onclick="toggleSpeech('summary')" class="w-full flex items-center justify-center gap-2 bg-orange-100 hover:bg-orange-200 text-orange-800 border border-orange-300 py-2 px-4 rounded-lg font-semibold transition-colors shadow-sm">
                             <i data-lucide="file-text" class="w-5 h-5"></i>
                             <span id="btn-summary-text">Resumen</span>
@@ -234,7 +232,7 @@
                         </p>
                     </div>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8 mb-8">
                         <div class="bg-orange-50 p-4 rounded-lg border border-orange-200">
                             <h3 class="font-bold text-orange-800 mb-2">Expansión Digital</h3>
                             <p class="text-sm text-gray-600">El aumento de dispositivos conectados incrementa los puntos vulnerables en el hogar y la escuela.</p>
@@ -243,6 +241,14 @@
                             <h3 class="font-bold text-blue-800 mb-2">Protección de Activos</h3>
                             <p class="text-sm text-gray-600">Salvaguardar datos sensibles es tan vital como proteger la integridad física del menor.</p>
                         </div>
+                    </div>
+
+                    <!-- NUEVO CONTENIDO INICIO -->
+                    <div class="mt-8 p-6 bg-orange-50 border-t-2 border-orange-200 rounded-lg">
+                        <h4 class="text-lg font-bold text-orange-800 mb-3 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5"></i> Profundización: El Factor Humano</h4>
+                        <p class="text-gray-700 text-justify leading-relaxed">
+                            Más allá de la infraestructura tecnológica, es fundamental reconocer que el eslabón más fuerte en la cadena de seguridad no es un software, sino el usuario educado. La alfabetización digital debe trascender el simple manejo operativo de dispositivos para integrar una conciencia crítica sobre el valor de la información personal. En el entorno familiar y escolar, esto implica pasar de un modelo de prohibición a uno de acompañamiento activo, donde los adultos no solo supervisan, sino que dialogan sobre los riesgos y oportunidades de la red. La ciberseguridad, entendida como cultura, requiere una actualización constante ante amenazas que evolucionan diariamente, como la ingeniería social o el malware avanzado. Solo mediante la construcción de una ciudadanía digital responsable, capaz de discernir entre contenido seguro y malicioso, podremos mitigar la vulnerabilidad inherente a la hiperconectividad y garantizar que el acceso a la tecnología siga siendo una fuente de desarrollo para las nuevas generaciones.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -268,7 +274,7 @@
                     </div>
 
                     <!-- Visual Grid for CID -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                         <!-- Card 1 -->
                         <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all text-center group">
                             <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-orange-600 group-hover:text-white transition-colors">
@@ -294,6 +300,14 @@
                             <p class="text-sm text-gray-500">Acceso fiable y oportuno a datos y recursos. Previene interrupciones.</p>
                         </div>
                     </div>
+
+                    <!-- NUEVO CONTENIDO TEORÍA -->
+                    <div class="mt-8 p-6 bg-orange-50 border-t-2 border-orange-200 rounded-lg">
+                        <h4 class="text-lg font-bold text-orange-800 mb-3 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5"></i> Profundización: Interdependencia CID</h4>
+                        <p class="text-gray-700 text-justify leading-relaxed">
+                            La interdependencia de estos tres pilares es vital; si uno falla, el sistema completo se compromete. Por ejemplo, en un entorno educativo virtual, la pérdida de disponibilidad impide el derecho a la educación, mientras que una brecha de confidencialidad vulnera el derecho a la privacidad del menor. Es crucial entender que la seguridad absoluta es una utopía; el objetivo de aplicar la tríada CID es gestionar el riesgo hasta niveles aceptables. Esto se logra mediante capas de defensa: contraseñas robustas para la confidencialidad, sumas de verificación y copias de seguridad para la integridad, y mantenimiento preventivo para la disponibilidad. Al aplicar este modelo teórico a la vida cotidiana, transformamos conceptos abstractos en hábitos digitales saludables, como no compartir claves, verificar la fuente de los archivos antes de descargarlos y mantener los dispositivos actualizados, creando así un escudo digital resiliente frente a las intrusiones externas. La implementación de estos principios no requiere conocimientos técnicos avanzados, sino una disciplina constante en la gestión de nuestra identidad digital.
+                        </p>
+                    </div>
                 </div>
             </section>
 
@@ -307,7 +321,7 @@
                     
                     <p class="mb-8 text-gray-600">Este mapa conceptual interactivo desglosa la relación entre las amenazas tecnológicas, las vulnerabilidades humanas y las consecuencias en el entorno digital de los menores.</p>
 
-                    <div class="concept-grid">
+                    <div class="concept-grid mb-8">
                         <!-- Nodo Central -->
                         <div class="col-span-full bg-orange-600 text-white p-6 rounded-xl text-center shadow-lg">
                             <h3 class="text-xl font-bold uppercase tracking-wider">Ciberseguridad en Menores</h3>
@@ -356,6 +370,14 @@
                             <p class="text-sm text-gray-600 mt-1">La intersección de estas áreas define la seguridad del menor. Un fallo en la defensa técnica (ej. sin antivirus) facilita el Grooming; la falta de educación digital potencia el Phishing.</p>
                         </div>
                     </div>
+
+                    <!-- NUEVO CONTENIDO MAPA -->
+                    <div class="mt-8 p-6 bg-orange-50 border-t-2 border-orange-200 rounded-lg">
+                        <h4 class="text-lg font-bold text-orange-800 mb-3 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5"></i> Profundización: Visión Sistémica</h4>
+                        <p class="text-gray-700 text-justify leading-relaxed">
+                            Este esquema visual no solo categoriza las amenazas, sino que revela la naturaleza sistémica de la ciberseguridad. Observamos cómo los riesgos técnicos, como el malware, a menudo sirven como herramientas facilitadoras para delitos psicosociales más graves, como el grooming o la sextorsión. Por ejemplo, un dispositivo infectado puede permitir a un agresor acceder a la cámara web o a los archivos privados de un menor, proporcionando el material necesario para la coacción. Por tanto, las estrategias de defensa no pueden ser aisladas; el control parental técnico debe coexistir necesariamente con la educación emocional y la configuración de privacidad. Comprender estas conexiones nos permite anticipar vectores de ataque complejos que combinan ingeniería social con vulnerabilidades de software. Este enfoque holístico es la única vía efectiva para proteger la integridad del menor en un ecosistema digital donde las fronteras entre lo técnico y lo humano son cada vez más difusas.
+                        </p>
+                    </div>
                 </div>
             </section>
 
@@ -379,7 +401,7 @@
                         </p>
                     </div>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                         <div class="bg-red-50 p-5 rounded-xl border border-red-100">
                             <div class="flex items-center gap-2 mb-2 text-red-700 font-bold">
                                 <i data-lucide="mail-warning" class="w-5 h-5"></i> Phishing
@@ -392,6 +414,14 @@
                             </div>
                             <p class="text-sm text-gray-700">Hostigamiento reiterado a través de medios digitales. <span class="block mt-1 text-xs font-semibold text-purple-500">Señal: Retraimiento social y ansiedad.</span></p>
                         </div>
+                    </div>
+
+                    <!-- NUEVO CONTENIDO RIESGOS -->
+                    <div class="mt-8 p-6 bg-orange-50 border-t-2 border-orange-200 rounded-lg">
+                        <h4 class="text-lg font-bold text-orange-800 mb-3 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5"></i> Profundización: Dinámicas de Manipulación</h4>
+                        <p class="text-gray-700 text-justify leading-relaxed">
+                            Es imperativo destacar que estos riesgos no operan en el vacío; se alimentan de la inexperiencia y la curiosidad natural de los menores. En el caso del phishing, los atacantes diseñan escenarios emocionalmente manipuladores, generando urgencia o miedo para anular el juicio crítico de la víctima. Paralelamente, el ciberacoso y la suplantación de identidad erosionan la salud mental de manera silenciosa, extendiendo el trauma más allá del horario escolar y penetrando en la seguridad del hogar. La normalización de compartir la vida privada en redes sociales amplifica estos peligros, creando una huella digital que puede ser rastreada y explotada años después. La prevención requiere que padres y educadores estén atentos a cambios sutiles en la conducta, como el retraimiento o la ansiedad al usar dispositivos, y fomenten un clima de confianza donde el menor pueda reportar incidentes sin temor a represalias o a la confiscación de sus equipos tecnológicos.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -462,12 +492,20 @@
                         </p>
                     </div>
 
-                    <div class="bg-orange-50 rounded-lg p-6 border border-orange-200 flex flex-col md:flex-row items-center gap-6">
+                    <div class="bg-orange-50 rounded-lg p-6 border border-orange-200 flex flex-col md:flex-row items-center gap-6 mb-8">
                         <i data-lucide="lightbulb" class="w-12 h-12 text-orange-600 flex-shrink-0"></i>
                         <div>
                             <h3 class="font-bold text-orange-800 text-lg">Conclusión Clave</h3>
                             <p class="text-sm text-gray-700 mt-2">"La seguridad en internet no trata solo de proteger ordenadores, trata de proteger a las personas que los usan. La educación es la herramienta más poderosa contra la ciberdelincuencia."</p>
                         </div>
+                    </div>
+
+                    <!-- NUEVO CONTENIDO REFLEXIÓN -->
+                    <div class="mt-8 p-6 bg-orange-50 border-t-2 border-orange-200 rounded-lg">
+                        <h4 class="text-lg font-bold text-orange-800 mb-3 flex items-center gap-2"><i data-lucide="book-open" class="w-5 h-5"></i> Profundización: Ética y Responsabilidad</h4>
+                        <p class="text-gray-700 text-justify leading-relaxed">
+                            Mirando hacia el futuro, la ciudadanía digital exige una ética del cuidado que trascienda la autoprotección para abarcar el bienestar comunitario. No basta con proteger nuestros propios datos; debemos educar para no ser cómplices, por acción u omisión, de la violencia digital que sufren otros. La tecnología, con todo su potencial transformador, es un amplificador de las intenciones humanas, y depende de nosotros orientar esa amplificación hacia la empatía y el conocimiento. Al fomentar el pensamiento crítico frente a la desinformación y el respeto en las interacciones virtuales, estamos construyendo los cimientos de una sociedad digital democrática y segura. La ciberseguridad, en última instancia, es un acto de responsabilidad colectiva. Cada medida preventiva que adoptamos y cada lección que transmitimos contribuye a crear un internet más seguro, donde los derechos de la infancia sean respetados y donde la tecnología sirva verdaderamente al desarrollo humano integral.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -638,6 +676,7 @@
             textToRead = sectionSummaries[sectionId] || "No hay resumen disponible para esta sección.";
         } else {
             // Lectura Completa: Extraer texto limpio
+            // .innerText leerá todo el texto visible, incluyendo los nuevos párrafos añadidos
             textToRead = visibleSection.innerText;
             textToRead = textToRead.replace(/(\r\n|\n|\r)/gm, ". ");
         }
